@@ -27,7 +27,7 @@ from pathlib import Path
 from aiogram import Bot, Dispatcher, F
 from aiogram.client.default import DefaultBotProperties
 from aiogram.enums import ParseMode
-from aiogram.filters import Command
+from aiogram.filters import Command, CommandObject
 from aiogram.methods import GetAvailableGifts, GetMyStarBalance, SendGift
 from aiogram.types import CallbackQuery, InlineKeyboardButton, InlineKeyboardMarkup, LabeledPrice, Message, PreCheckoutQuery
 
@@ -339,8 +339,8 @@ async def cmd_start(message: Message):
 
 
 @dp.message(Command("me"))
-async def cmd_me(message: Message):
-    name = (message.get_args().strip() or message.from_user.first_name)[:64]
+async def cmd_me(message: Message, command: CommandObject):
+    name = ((command.args or "").strip() or message.from_user.first_name)[:64]
     register_user(message.from_user.id, name)
     await message.answer(
         f"✅ Запомнил: <b>{esc(name)}</b>.\n"
@@ -350,15 +350,15 @@ async def cmd_me(message: Message):
 
 
 @dp.message(Command("win"))
-async def cmd_win(message: Message):
+async def cmd_win(message: Message, command: CommandObject):
     if not is_owner(message.from_user.id):
         await message.answer("Команда /win только для владельца бота.")
         return
-    if not message.get_args():
+    if not (command.args or "").strip():
         await message.answer("Формат: /win @ник1 @ник2 (можно несколько победителей).")
         return
     winners, failed = [], []
-    for arg in message.get_args().split():
+    for arg in (command.args or "").split():
         hit = find_user_by_name(arg)
         if hit:
             winners.append(hit)
@@ -409,7 +409,7 @@ async def cmd_week_top(message: Message):
 
 
 @dp.message(Command("reward_week"))
-async def cmd_reward_week(message: Message):
+async def cmd_reward_week(message: Message, command: CommandObject):
     if not is_owner(message.from_user.id):
         await message.answer("Команда только для владельца бота.")
         return
@@ -434,8 +434,8 @@ async def cmd_reward_week(message: Message):
     uid, name, wins = top[0]
     text = str(CFG.get("week_text", "🏆 Лучший игрок недели в мафии!"))[:128]
     upgrade = bool(CFG.get("pay_for_upgrade"))
-    if message.get_args():
-        manual = find_user_by_name(message.get_args().strip())
+    if (command.args or "").strip():
+        manual = find_user_by_name((command.args or "").strip())
         if not manual:
             await message.answer("Игрока не нашёл — пусть напишет мне /me Имя.")
             return
@@ -539,7 +539,7 @@ async def cmd_ton_deploy(message: Message):
 
 
 @dp.message(Command("ton_mint"))
-async def cmd_ton_mint(message: Message):
+async def cmd_ton_mint(message: Message, command: CommandObject):
     if not is_owner(message.from_user.id):
         await message.answer("Команда только для владельца бота.")
         return
@@ -547,7 +547,7 @@ async def cmd_ton_mint(message: Message):
     if problem:
         await message.answer(f"TON не готов: {problem}")
         return
-    args = message.get_args().split()
+    args = (command.args or "").split()
     if len(args) < 2:
         await message.answer("Формат: /ton_mint &lt;Трофей&gt; &lt;адрес&gt; — например:\n/ton_mint Дон UQ...")
         return
