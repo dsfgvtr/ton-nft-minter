@@ -37,7 +37,7 @@ BASE_DIR = Path(__file__).resolve().parent
 GIFTS_CONFIG_FILE = BASE_DIR / "gifts_config.json"
 WEEKLY_FILE = BASE_DIR / "leaderboard.json"
 REGISTRY_FILE = BASE_DIR / "registry.json"
-TROPHIES_DIR = BASE_DIR.parent / "ton_nft_minter" / "images_gen_flat"
+TROPHIES_DIR = BASE_DIR.parent / "images_gen_flat"
 
 # Витрина трофеев для /trophies: картинка + описание (файлы рядом с проектом NFT)
 TROPHY_ITEMS = [
@@ -120,7 +120,7 @@ def save_leaderboard(board: dict) -> None:
 #   /ton_deploy — деплой коллекции «Трофеи Мафии» (с кнопкой подтверждения);
 #   /ton_mint <Трофей> <адрес> — минт трофея на адрес получателя (с подтверждением).
 # Сеть берётся из config_mafia.json (network: testnet/mainnet) — пока тестируем, testnet.
-TON_DIR = BASE_DIR.parent / "ton_nft_minter"
+TON_DIR = BASE_DIR.parent
 TON_CONFIG_NAME = "config_mafia.json"
 TON_CONFIG_FILE = TON_DIR / TON_CONFIG_NAME
 TON_PLACEHOLDER = "ВАШ_ХОСТING"
