@@ -1,15 +1,9 @@
 {
   "name": "Финалист #12",
   "description": "Дошёл до финального голосования и выжил",
-  "image": "https://dsfgvtr.github.io/ton-nft-minter/mafia/images/12.png",
+  "image": "https://dsfgvtr.github.io/ton-nft-minter/mafia/12.png",
   "attributes": [
-    {
-      "trait_type": "Категория",
-      "value": "Звание"
-    },
-    {
-      "trait_type": "Редкость",
-      "value": "Обычный"
-    }
+    {"trait_type": "Категория", "value": "Звание"},
+    {"trait_type": "Редкость", "value": "Обычный"}
   ]
 }

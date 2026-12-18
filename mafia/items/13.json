@@ -1,15 +1,9 @@
 {
   "name": "Первый подозреваемый #13",
   "description": "Первая цель стола — но выжил и доказал невиновность",
-  "image": "https://dsfgvtr.github.io/ton-nft-minter/mafia/images/13.png",
+  "image": "https://dsfgvtr.github.io/ton-nft-minter/mafia/13.png",
   "attributes": [
-    {
-      "trait_type": "Категория",
-      "value": "Звание"
-    },
-    {
-      "trait_type": "Редкость",
-      "value": "Обычный"
-    }
+    {"trait_type": "Категория", "value": "Звание"},
+    {"trait_type": "Редкость", "value": "Обычный"}
   ]
 }

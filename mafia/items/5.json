@@ -1,15 +1,9 @@
 {
   "name": "Маньяк #5",
   "description": "Соло-игрок против всех",
-  "image": "https://dsfgvtr.github.io/ton-nft-minter/mafia/images/5.png",
+  "image": "https://dsfgvtr.github.io/ton-nft-minter/mafia/5.png",
   "attributes": [
-    {
-      "trait_type": "Категория",
-      "value": "Роль"
-    },
-    {
-      "trait_type": "Редкость",
-      "value": "Редкий"
-    }
+    {"trait_type": "Категория", "value": "Роль"},
+    {"trait_type": "Редкость", "value": "Редкий"}
   ]
 }

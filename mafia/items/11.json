@@ -1,15 +1,9 @@
 {
   "name": "Легенда арены #11",
   "description": "Побеждал во всех ролях",
-  "image": "https://dsfgvtr.github.io/ton-nft-minter/mafia/images/11.png",
+  "image": "https://dsfgvtr.github.io/ton-nft-minter/mafia/11.png",
   "attributes": [
-    {
-      "trait_type": "Категория",
-      "value": "Звание"
-    },
-    {
-      "trait_type": "Редкость",
-      "value": "Обычный"
-    }
+    {"trait_type": "Категория", "value": "Звание"},
+    {"trait_type": "Редкость", "value": "Обычный"}
   ]
 }

@@ -1,15 +1,9 @@
 {
   "name": "Первая кровь #10",
   "description": "Участие в самой первой партии",
-  "image": "https://dsfgvtr.github.io/ton-nft-minter/mafia/images/10.png",
+  "image": "https://dsfgvtr.github.io/ton-nft-minter/mafia/10.png",
   "attributes": [
-    {
-      "trait_type": "Категория",
-      "value": "Звание"
-    },
-    {
-      "trait_type": "Редкость",
-      "value": "Редкий"
-    }
+    {"trait_type": "Категория", "value": "Звание"},
+    {"trait_type": "Редкость", "value": "Редкий"}
   ]
 }

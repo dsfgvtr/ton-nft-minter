@@ -1,15 +1,9 @@
 {
   "name": "Мирный житель #4",
   "description": "Выжил и помог городу",
-  "image": "https://dsfgvtr.github.io/ton-nft-minter/mafia/images/4.png",
+  "image": "https://dsfgvtr.github.io/ton-nft-minter/mafia/4.png",
   "attributes": [
-    {
-      "trait_type": "Категория",
-      "value": "Роль"
-    },
-    {
-      "trait_type": "Редкость",
-      "value": "Обычный"
-    }
+    {"trait_type": "Категория", "value": "Роль"},
+    {"trait_type": "Редкость", "value": "Обычный"}
   ]
 }

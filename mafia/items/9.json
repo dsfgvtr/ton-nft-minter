@@ -1,15 +1,9 @@
 {
   "name": "Ветеран стола #9",
   "description": "Сотня партий за плечами",
-  "image": "https://dsfgvtr.github.io/ton-nft-minter/mafia/images/9.png",
+  "image": "https://dsfgvtr.github.io/ton-nft-minter/mafia/9.png",
   "attributes": [
-    {
-      "trait_type": "Категория",
-      "value": "Звание"
-    },
-    {
-      "trait_type": "Редкость",
-      "value": "Обычный"
-    }
+    {"trait_type": "Категория", "value": "Звание"},
+    {"trait_type": "Редкость", "value": "Обычный"}
   ]
 }

@@ -1,15 +1,9 @@
 {
   "name": "Победитель города #6",
   "description": "Город вычислил всю мафию",
-  "image": "https://dsfgvtr.github.io/ton-nft-minter/mafia/images/6.png",
+  "image": "https://dsfgvtr.github.io/ton-nft-minter/mafia/6.png",
   "attributes": [
-    {
-      "trait_type": "Категория",
-      "value": "Звание"
-    },
-    {
-      "trait_type": "Редкость",
-      "value": "Обычный"
-    }
+    {"trait_type": "Категория", "value": "Звание"},
+    {"trait_type": "Редкость", "value": "Обычный"}
   ]
 }
