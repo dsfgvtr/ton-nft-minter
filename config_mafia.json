@@ -1,0 +1,41 @@
+{
+  "network": "testnet",
+  "metadata_dir": "metadata_mafia",
+
+  "collection_name": "Трофеи Мафии",
+  "collection_description": "Коллекция трофеев арены мафии: роли и звания для победителей партий",
+  "collection_image": "collection.png",
+  "cover_image": "",
+  "collection_uri": "https://ВАШ_ХОСТING/mafia/collection.json",
+
+  "owner_address": "UQXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+  "royalty_address": "UQXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+  "royalty_numerator": 50,
+  "royalty_denominator": 1000,
+
+  "items_prefix_uri": "https://ВАШ_ХОСТING/mafia/items/",
+  "images_base_uri": "https://ВАШ_ХОСТING/mafia/images/",
+
+  "collection_address": "",
+
+  "prices_stars": {
+    "Обычный": 10,
+    "Редкий": 25,
+    "Эпик": 100
+  },
+
+  "trophies": [
+    {"name": "Дон", "category": "Роль", "description": "Возглавил мафию и довёл её до победы"},
+    {"name": "Комиссар", "category": "Роль", "description": "Проницательный следователь, нашёл убийц"},
+    {"name": "Доктор", "category": "Роль", "description": "Спасал город ночными лечениями"},
+    {"name": "Мафия", "category": "Роль", "description": "Ночь принадлежит семье"},
+    {"name": "Мирный житель", "category": "Роль", "description": "Выжил и помог городу"},
+    {"name": "Маньяк", "category": "Роль", "description": "Соло-игрок против всех"},
+    {"name": "Победитель города", "category": "Звание", "description": "Город вычислил всю мафию"},
+    {"name": "Победитель мафии", "category": "Звание", "description": "Семья перехитрила город"},
+    {"name": "Лучший игрок вечера", "category": "Звание", "description": "Голос дня и выстрел ночи — всё точно"},
+    {"name": "Ветеран стола", "category": "Звание", "description": "Сотня партий за плечами"},
+    {"name": "Первая кровь", "category": "Звание", "description": "Участие в самой первой партии"},
+    {"name": "Легенда арены", "category": "Звание", "description": "Побеждал во всех ролях"}
+  ]
+}

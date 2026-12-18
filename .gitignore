@@ -1,0 +1,9 @@
+mnemonic.txt
+deployed_collection.json
+sales.json
+awards.json
+awards_log.json
+__pycache__/
+*.pyc
+registry.json
+leaderboard.json
