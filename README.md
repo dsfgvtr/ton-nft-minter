@@ -5,7 +5,7 @@
 | | Коллекция 1: ВкусныйTON | Коллекция 2: Трофеи Мафии |
 |---|---|---|
 | Конфиг | `config.json` | `config_mafia.json` |
-| Список | 51 блюдо (`dishes`) | 12 трофеев (`trophies`) |
+| Список | 54 блюда (`dishes`) | 15 трофеев (`trophies`) |
 | Метаданные | `generate_metadata.py` → `metadata/` | `generate_metadata.py config_mafia.json` → `metadata_mafia/` |
 | Назначение | продавать (Stars/Getgems) | дарить победителям партий |
 
@@ -24,16 +24,17 @@
 - `shop_bot.py` — бот-витрина: каталог с карточками NFT (фото + описание),
   оплата в Stars → передача NFT покупателю; в sales.json пишется разбивка
   выручки (оценка комиссии Telegram при выводе, роялти автору, итог владельцу).
-- `bots/reward_bot.py` — бот наград по мафии: реестр игроков, победы недели,
-  гифты за Stars, витрина трофеев и минт трофеев NFT прямо из бота
-  (`/ton_status`, `/ton_deploy`, `/ton_mint`), настройки в `bots/gifts_config.json`.
+- `bots/reward_bot.py` — бот наград: реестр игроков, победы живых партий,
+  топ недели, гифты за Stars (с NFT-апгрейдом), витрина трофеев `/trophies`,
+  деплой и минт трофеев прямо из бота (`/ton_status`, `/ton_deploy`, `/ton_mint`).
+- `bots/gifts_config.json` — настройки награждения (gift_id, week_gift_id, owner_id).
 - `sales.json` — реестр продаж (создаётся автоматически)
 
 ## Установка
 
 ```
 pip install -r requirements.txt
-pip install aiogram   # только для shop_bot.py и reward_bot.py
+pip install aiogram   # для shop_bot.py и reward_bot.py
 ```
 
 ## Быстрый порядок запуска
@@ -70,7 +71,7 @@ python deploy_collection.py config_mafia.json
 export BOT_TOKEN="токен из @BotFather"
 python shop_bot.py
 ```
-Каталог 51 блюда, покупка инвойсом в Stars, после оплаты бот спрашивает
+Каталог 54 блюда, покупка инвойсом в Stars, после оплаты бот спрашивает
 TON-адрес покупателя и передаёт NFT. Звёзды остаются на балансе бота.
 
 **За TON:** выкладывай коллекцию на Getgems — там покупатели платят TON,
@@ -87,7 +88,7 @@ python award_nft.py
 Батч-минтит трофеи сразу на адреса победителей. Дважды один и тот же трофей
 не выдаётся — индексы продолжаются автоматически (лог: `awards_log.json`).
 
-Тон-адреса участников: человек присылает адрес в чат (или из Telegram Wallet:
+Tон-адреса участников: человек присылает адрес в чат (или из Telegram Wallet:
 Настройки → Кошельки → показать адрес). NFT появится в его кошельке
 (Telegram Wallet / Tonkeeper) и на tonviewer.org.
 
