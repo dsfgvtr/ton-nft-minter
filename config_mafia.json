@@ -1,44 +1,385 @@
 {
   "network": "testnet",
   "metadata_dir": "metadata_mafia",
-
   "collection_name": "Трофеи Мафии",
   "collection_description": "Коллекция трофеев арены мафии: роли и звания для победителей партий",
   "collection_image": "collection.png",
   "cover_image": "",
-  "collection_uri": "https://ВАШ_ХОСТING/mafia/collection.json",
-
-  "owner_address": "UQXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
-  "royalty_address": "UQXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+  "collection_uri": "https://dsfgvtr.github.io/ton-nft-minter/mafia/collection.json",
+  "owner_address": "UQCxNnVL8RcaQYlhfWzXacaJTPw0FehVg9dqwEgD7Vfqh6KW",
+  "royalty_address": "UQCxNnVL8RcaQYlhfWzXacaJTPw0FehVg9dqwEgD7Vfqh6KW",
   "royalty_numerator": 50,
   "royalty_denominator": 1000,
-
-  "items_prefix_uri": "https://ВАШ_ХОСТING/mafia/items/",
-  "images_base_uri": "https://ВАШ_ХОСТING/mafia/images/",
-
   "collection_address": "",
-
+  "items_prefix_uri": "https://dsfgvtr.github.io/ton-nft-minter/mafia/items/",
+  "images_base_uri": "https://dsfgvtr.github.io/ton-nft-minter/mafia/images/",
   "prices_stars": {
     "Обычный": 10,
     "Редкий": 25,
     "Эпик": 100
   },
-
   "trophies": [
-    {"name": "Дон", "category": "Роль", "description": "Возглавил мафию и довёл её до победы"},
-    {"name": "Комиссар", "category": "Роль", "description": "Проницательный следователь, нашёл убийц"},
-    {"name": "Доктор", "category": "Роль", "description": "Спасал город ночными лечениями"},
-    {"name": "Мафия", "category": "Роль", "description": "Ночь принадлежит семье"},
-    {"name": "Мирный житель", "category": "Роль", "description": "Выжил и помог городу"},
-    {"name": "Маньяк", "category": "Роль", "description": "Соло-игрок против всех"},
-    {"name": "Победитель города", "category": "Звание", "description": "Город вычислил всю мафию"},
-    {"name": "Победитель мафии", "category": "Звание", "description": "Семья перехитрила город"},
-    {"name": "Лучший игрок вечера", "category": "Звание", "description": "Голос дня и выстрел ночи — всё точно"},
-    {"name": "Ветеран стола", "category": "Звание", "description": "Сотня партий за плечами"},
-    {"name": "Первая кровь", "category": "Звание", "description": "Участие в самой первой партии"},
-    {"name": "Легенда арены", "category": "Звание", "description": "Побеждал во всех ролях"},
-    {"name": "Финалист", "category": "Звание", "description": "Дошёл до финального голосования и выжил"},
-    {"name": "Первый подозреваемый", "category": "Звание", "description": "Первая цель стола — но выжил и доказал невиновность"},
-    {"name": "Снайпер города", "category": "Звание", "description": "Ни одного промаха по мафии за партию"}
+    {
+      "name": "Дон",
+      "category": "Роль",
+      "description": "Возглавил мафию и довёл её до победы"
+    },
+    {
+      "name": "Комиссар",
+      "category": "Роль",
+      "description": "Проницательный следователь, нашёл убийц"
+    },
+    {
+      "name": "Доктор",
+      "category": "Роль",
+      "description": "Спасал город ночными лечениями"
+    },
+    {
+      "name": "Мафия",
+      "category": "Роль",
+      "description": "Ночь принадлежит семье"
+    },
+    {
+      "name": "Мирный житель",
+      "category": "Роль",
+      "description": "Выжил и помог городу"
+    },
+    {
+      "name": "Маньяк",
+      "category": "Роль",
+      "description": "Соло-игрок против всех"
+    },
+    {
+      "name": "Победитель города",
+      "category": "Звание",
+      "description": "Город вычислил всю мафию"
+    },
+    {
+      "name": "Победитель мафии",
+      "category": "Звание",
+      "description": "Семья перехитрила город"
+    },
+    {
+      "name": "Лучший игрок вечера",
+      "category": "Звание",
+      "description": "Голос дня и выстрел ночи — всё точно"
+    },
+    {
+      "name": "Ветеран стола",
+      "category": "Звание",
+      "description": "Сотня партий за плечами"
+    },
+    {
+      "name": "Первая кровь",
+      "category": "Звание",
+      "description": "Участие в самой первой партии"
+    },
+    {
+      "name": "Легенда арены",
+      "category": "Звание",
+      "description": "Побеждал во всех ролях"
+    },
+    {
+      "name": "Финалист",
+      "category": "Звание",
+      "description": "Дошёл до финального голосования и выжил"
+    },
+    {
+      "name": "Первый подозреваемый",
+      "category": "Звание",
+      "description": "Первая цель стола — но выжил и доказал невиновность"
+    },
+    {
+      "name": "Снайпер города",
+      "category": "Звание",
+      "description": "Ни одного промаха по мафии за партию"
+    }
+  ],
+  "items": [
+    {
+      "index": 0,
+      "name": "Дон #0",
+      "dish": "Дон",
+      "description": "Возглавил мафию и довёл её до победы",
+      "image": "0.png",
+      "attributes": [
+        {
+          "trait_type": "Категория",
+          "value": "Роль"
+        },
+        {
+          "trait_type": "Редкость",
+          "value": "Эпик"
+        }
+      ],
+      "price_stars": 100,
+      "recipient": ""
+    },
+    {
+      "index": 1,
+      "name": "Комиссар #1",
+      "dish": "Комиссар",
+      "description": "Проницательный следователь, нашёл убийц",
+      "image": "1.png",
+      "attributes": [
+        {
+          "trait_type": "Категория",
+          "value": "Роль"
+        },
+        {
+          "trait_type": "Редкость",
+          "value": "Обычный"
+        }
+      ],
+      "price_stars": 10,
+      "recipient": ""
+    },
+    {
+      "index": 2,
+      "name": "Доктор #2",
+      "dish": "Доктор",
+      "description": "Спасал город ночными лечениями",
+      "image": "2.png",
+      "attributes": [
+        {
+          "trait_type": "Категория",
+          "value": "Роль"
+        },
+        {
+          "trait_type": "Редкость",
+          "value": "Обычный"
+        }
+      ],
+      "price_stars": 10,
+      "recipient": ""
+    },
+    {
+      "index": 3,
+      "name": "Мафия #3",
+      "dish": "Мафия",
+      "description": "Ночь принадлежит семье",
+      "image": "3.png",
+      "attributes": [
+        {
+          "trait_type": "Категория",
+          "value": "Роль"
+        },
+        {
+          "trait_type": "Редкость",
+          "value": "Обычный"
+        }
+      ],
+      "price_stars": 10,
+      "recipient": ""
+    },
+    {
+      "index": 4,
+      "name": "Мирный житель #4",
+      "dish": "Мирный житель",
+      "description": "Выжил и помог городу",
+      "image": "4.png",
+      "attributes": [
+        {
+          "trait_type": "Категория",
+          "value": "Роль"
+        },
+        {
+          "trait_type": "Редкость",
+          "value": "Обычный"
+        }
+      ],
+      "price_stars": 10,
+      "recipient": ""
+    },
+    {
+      "index": 5,
+      "name": "Маньяк #5",
+      "dish": "Маньяк",
+      "description": "Соло-игрок против всех",
+      "image": "5.png",
+      "attributes": [
+        {
+          "trait_type": "Категория",
+          "value": "Роль"
+        },
+        {
+          "trait_type": "Редкость",
+          "value": "Редкий"
+        }
+      ],
+      "price_stars": 25,
+      "recipient": ""
+    },
+    {
+      "index": 6,
+      "name": "Победитель города #6",
+      "dish": "Победитель города",
+      "description": "Город вычислил всю мафию",
+      "image": "6.png",
+      "attributes": [
+        {
+          "trait_type": "Категория",
+          "value": "Звание"
+        },
+        {
+          "trait_type": "Редкость",
+          "value": "Обычный"
+        }
+      ],
+      "price_stars": 10,
+      "recipient": ""
+    },
+    {
+      "index": 7,
+      "name": "Победитель мафии #7",
+      "dish": "Победитель мафии",
+      "description": "Семья перехитрила город",
+      "image": "7.png",
+      "attributes": [
+        {
+          "trait_type": "Категория",
+          "value": "Звание"
+        },
+        {
+          "trait_type": "Редкость",
+          "value": "Обычный"
+        }
+      ],
+      "price_stars": 10,
+      "recipient": ""
+    },
+    {
+      "index": 8,
+      "name": "Лучший игрок вечера #8",
+      "dish": "Лучший игрок вечера",
+      "description": "Голос дня и выстрел ночи — всё точно",
+      "image": "8.png",
+      "attributes": [
+        {
+          "trait_type": "Категория",
+          "value": "Звание"
+        },
+        {
+          "trait_type": "Редкость",
+          "value": "Обычный"
+        }
+      ],
+      "price_stars": 10,
+      "recipient": ""
+    },
+    {
+      "index": 9,
+      "name": "Ветеран стола #9",
+      "dish": "Ветеран стола",
+      "description": "Сотня партий за плечами",
+      "image": "9.png",
+      "attributes": [
+        {
+          "trait_type": "Категория",
+          "value": "Звание"
+        },
+        {
+          "trait_type": "Редкость",
+          "value": "Обычный"
+        }
+      ],
+      "price_stars": 10,
+      "recipient": ""
+    },
+    {
+      "index": 10,
+      "name": "Первая кровь #10",
+      "dish": "Первая кровь",
+      "description": "Участие в самой первой партии",
+      "image": "10.png",
+      "attributes": [
+        {
+          "trait_type": "Категория",
+          "value": "Звание"
+        },
+        {
+          "trait_type": "Редкость",
+          "value": "Редкий"
+        }
+      ],
+      "price_stars": 25,
+      "recipient": ""
+    },
+    {
+      "index": 11,
+      "name": "Легенда арены #11",
+      "dish": "Легенда арены",
+      "description": "Побеждал во всех ролях",
+      "image": "11.png",
+      "attributes": [
+        {
+          "trait_type": "Категория",
+          "value": "Звание"
+        },
+        {
+          "trait_type": "Редкость",
+          "value": "Обычный"
+        }
+      ],
+      "price_stars": 10,
+      "recipient": ""
+    },
+    {
+      "index": 12,
+      "name": "Финалист #12",
+      "dish": "Финалист",
+      "description": "Дошёл до финального голосования и выжил",
+      "image": "12.png",
+      "attributes": [
+        {
+          "trait_type": "Категория",
+          "value": "Звание"
+        },
+        {
+          "trait_type": "Редкость",
+          "value": "Обычный"
+        }
+      ],
+      "price_stars": 10,
+      "recipient": ""
+    },
+    {
+      "index": 13,
+      "name": "Первый подозреваемый #13",
+      "dish": "Первый подозреваемый",
+      "description": "Первая цель стола — но выжил и доказал невиновность",
+      "image": "13.png",
+      "attributes": [
+        {
+          "trait_type": "Категория",
+          "value": "Звание"
+        },
+        {
+          "trait_type": "Редкость",
+          "value": "Обычный"
+        }
+      ],
+      "price_stars": 10,
+      "recipient": ""
+    },
+    {
+      "index": 14,
+      "name": "Снайпер города #14",
+      "dish": "Снайпер города",
+      "description": "Ни одного промаха по мафии за партию",
+      "image": "14.png",
+      "attributes": [
+        {
+          "trait_type": "Категория",
+          "value": "Звание"
+        },
+        {
+          "trait_type": "Редкость",
+          "value": "Обычный"
+        }
+      ],
+      "price_stars": 10,
+      "recipient": ""
+    }
   ]
 }
