@@ -1,0 +1,15 @@
+{
+  "name": "Доктор #2",
+  "description": "Спасал город ночными лечениями",
+  "image": "https://dsfgvtr.github.io/ton-nft-minter/mafia/images/2.png",
+  "attributes": [
+    {
+      "trait_type": "Категория",
+      "value": "Роль"
+    },
+    {
+      "trait_type": "Редкость",
+      "value": "Обычный"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Мафия #3",
+  "description": "Ночь принадлежит семье",
+  "image": "https://dsfgvtr.github.io/ton-nft-minter/mafia/images/3.png",
+  "attributes": [
+    {
+      "trait_type": "Категория",
+      "value": "Роль"
+    },
+    {
+      "trait_type": "Редкость",
+      "value": "Обычный"
+    }
+  ]
+}

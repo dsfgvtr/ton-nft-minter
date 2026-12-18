@@ -1,0 +1,15 @@
+{
+  "name": "Дон #0",
+  "description": "Возглавил мафию и довёл её до победы",
+  "image": "https://dsfgvtr.github.io/ton-nft-minter/mafia/images/0.png",
+  "attributes": [
+    {
+      "trait_type": "Категория",
+      "value": "Роль"
+    },
+    {
+      "trait_type": "Редкость",
+      "value": "Эпик"
+    }
+  ]
+}

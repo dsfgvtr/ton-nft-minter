@@ -1,0 +1,15 @@
+{
+  "name": "Комиссар #1",
+  "description": "Проницательный следователь, нашёл убийц",
+  "image": "https://dsfgvtr.github.io/ton-nft-minter/mafia/images/1.png",
+  "attributes": [
+    {
+      "trait_type": "Категория",
+      "value": "Роль"
+    },
+    {
+      "trait_type": "Редкость",
+      "value": "Обычный"
+    }
+  ]
+}

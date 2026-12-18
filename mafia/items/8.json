@@ -1,0 +1,15 @@
+{
+  "name": "Лучший игрок вечера #8",
+  "description": "Голос дня и выстрел ночи — всё точно",
+  "image": "https://dsfgvtr.github.io/ton-nft-minter/mafia/images/8.png",
+  "attributes": [
+    {
+      "trait_type": "Категория",
+      "value": "Звание"
+    },
+    {
+      "trait_type": "Редкость",
+      "value": "Обычный"
+    }
+  ]
+}

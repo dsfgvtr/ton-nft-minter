@@ -1,0 +1,15 @@
+{
+  "name": "Победитель мафии #7",
+  "description": "Семья перехитрила город",
+  "image": "https://dsfgvtr.github.io/ton-nft-minter/mafia/images/7.png",
+  "attributes": [
+    {
+      "trait_type": "Категория",
+      "value": "Звание"
+    },
+    {
+      "trait_type": "Редкость",
+      "value": "Обычный"
+    }
+  ]
+}
