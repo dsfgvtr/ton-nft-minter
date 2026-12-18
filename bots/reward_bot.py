@@ -53,6 +53,9 @@ TROPHY_ITEMS = [
     ("Ветеран стола", "trofey_veteran_stola.png", "🪑 Честь за долгие игры за столом."),
     ("Первая кровь", "trofey_pervaya_krov.png", "🩸 Первый удар в новой партии."),
     ("Легенда арены", "trofey_legenda_arena.png", "🏅 Высшее звание арены мафии."),
+    ("Финалист", "trofey_finalist.png", "🥈 Дошёл до финального голосования и выжил."),
+    ("Первый подозреваемый", "trofey_podozrevaemyy.png", "❓ Первая цель стола — но выжил и доказал невиновность."),
+    ("Снайпер города", "trofey_snayper.png", "🎯 Ни одного промаха по мафии за партию."),
 ]
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(message)s")
