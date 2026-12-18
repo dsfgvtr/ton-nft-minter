@@ -365,8 +365,10 @@ async def cmd_win(message: Message, command: CommandObject):
         else:
             failed.append(f"@{arg}")
     if not winners:
+        reg_preview = "; ".join(f"{uid}={nm}" for uid, nm in list(load_registry().items())[:5])
         await message.answer(
-            "Никого не нашёл. Игроки должны один раз написать мне /me Имя, потом повтори /win."
+            "Никого не нашёл. Игроки должны один раз написать мне /me Имя, потом повтори /win.\n"
+            f"🔍 Искал: «{esc((command.args or '').strip())}». В реестре: {esc(reg_preview) or 'пусто'}"
         )
         return
     record_wins(winners)
@@ -657,7 +659,7 @@ async def cmd_gifts(message: Message):
 @dp.message(Command("topup"))
 async def cmd_topup(message: Message):
     if not is_owner(message.from_user.id):
-        await message.answer("Команда только для владельца бota.")
+        await message.answer("Команда только для владельца бота.")
         return
     amount = int(CFG.get("topup_stars", 100))
     await message.answer_invoice(
