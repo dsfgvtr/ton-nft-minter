@@ -643,9 +643,11 @@ async def cmd_gifts(message: Message):
     balance = await bot(GetMyStarBalance())
     catalog = await bot(GetAvailableGifts())
     lines = [f"⭐ Баланс бота: {balance.amount} Stars.", ""]
-    for g in catalog.gifts:
+    for g in catalog.gifts[:40]:
         upgrade = f", апгрейд +{g.upgrade_star_count}★" if g.upgrade_star_count else ""
-        lines.append(f"• {g.name}: {g.star_count}★{upgrade} — id: <code>{g.id}</code>")
+        lines.append(f"• id: <code>{g.id}</code> — {g.star_count}★{upgrade}")
+    if len(catalog.gifts) > 40:
+        lines.append(f"… всего гифтов: {len(catalog.gifts)}, показаны первые 40")
     lines += ["",
               "Впиши id в gifts_config.json: gift_id (за партию) и week_gift_id (лучший недели),",
               "затем gifts_enabled: true. Пополнить звёзды: /topup"]
@@ -655,7 +657,7 @@ async def cmd_gifts(message: Message):
 @dp.message(Command("topup"))
 async def cmd_topup(message: Message):
     if not is_owner(message.from_user.id):
-        await message.answer("Команда только для владельца бота.")
+        await message.answer("Команда только для владельца бota.")
         return
     amount = int(CFG.get("topup_stars", 100))
     await message.answer_invoice(
