@@ -334,7 +334,7 @@ async def cmd_start(message: Message):
         "Владелец: /win @ник — зафиксировать победу, /week_top — топ недели.\n"
         "Награда «лучшего недели» — /reward_week (владелец).\n"
         "Коллекция трофеев — /trophies.\n"
-        "TON: /ton_status, /ton_deploy, /ton_mint <Трофей> <адрес> (владелец)."
+        "TON: /ton_status, /ton_deploy, /ton_mint &lt;Трофей&gt; &lt;адрес&gt; (владелец)."
     )
 
 
@@ -505,7 +505,7 @@ async def cmd_ton_status(message: Message):
         f"🏛 Коллекция «{esc(cfg.get('collection_name', ''))}»: "
         + (f"<code>{esc(deployed)}</code>" if deployed else "не деплоена (/ton_deploy)")
         + f"\n🖼 Трофеев в конфиге: {len(cfg.get('items', [])) or len(cfg.get('trophies', []))}\n\n"
-        "Команды: /ton_deploy — деплой, /ton_mint <Трофей> <адрес> — минт."
+        "Команды: /ton_deploy — деплой, /ton_mint &lt;Трофей&gt; &lt;адрес&gt; — минт."
     )
 
 
@@ -549,7 +549,7 @@ async def cmd_ton_mint(message: Message):
         return
     args = message.get_args().split()
     if len(args) < 2:
-        await message.answer("Формат: /ton_mint <Трофей> <адрес> — например:\n/ton_mint Дон UQ...")
+        await message.answer("Формат: /ton_mint &lt;Трофей&gt; &lt;адрес&gt; — например:\n/ton_mint Дон UQ...")
         return
     trophy_name = args[0]
     recipient_value = args[1]
@@ -609,7 +609,7 @@ async def on_ton_confirm(call: CallbackQuery):
             return
         await call.message.answer(
             f"🏛 Коллекция деплоится!\nАдрес: <code>{esc(address)}</code>\nTx: <code>{esc(tx)}</code>\n\n"
-            "Теперь минтуй трофеи: /ton_mint <Трофей> <адрес>"
+            "Теперь минтуй трофеи: /ton_mint &lt;Трофей&gt; &lt;адрес&gt;"
         )
     else:
         from ton_core import Address
